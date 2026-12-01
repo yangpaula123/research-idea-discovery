@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Idea Discovery"
+  short_description: "应用实验与统计理论双路线科研构思"
+  default_prompt: "Use $research-idea-discovery to calibrate my research goals, select the application-driven or theory-driven route, pursue evidence-based problem solving, and bridge routes only when justified. Verify novelty and proof or empirical evidence rigorously."
