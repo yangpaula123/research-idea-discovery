@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Idea Discovery"
+  short_description: "科研选题、跨域方法迁移、独立查新与预实验"
+  default_prompt: "Use $research-idea-discovery to find feasible research ideas, explore cross-domain methods, and independently verify novelty."

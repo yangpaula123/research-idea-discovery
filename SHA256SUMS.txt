@@ -1,0 +1,2 @@
+1c40939409b1834f95d696854a294340d08462f1129b6b5bcc8650b8c7e77854  archives/research-idea-discovery-v1.0.0.zip
+c8bc7d9848de68dffedece4f302830e6be71841f37a1fe18139db88049c8153f  archives/research-idea-discovery-v2.0.0.zip

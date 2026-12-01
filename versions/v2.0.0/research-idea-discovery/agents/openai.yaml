@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Idea Discovery"
+  short_description: "目标校准、知识图谱、实验发现与跨领域科研求解"
+  default_prompt: "Use $research-idea-discovery to calibrate my research goal, map the domain, establish credible baselines, discover experimental problems, and solve them across disciplines before rigorous novelty checks and independent validation."
