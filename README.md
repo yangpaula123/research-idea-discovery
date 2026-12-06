@@ -13,9 +13,16 @@ v2.0.0 由实际 v1.1.0 版本升级；两版均完成 ZIP 完整性检查，新
 
 本仓库包含通用 Skill 指令、参考资料和空白模板，不含真实科研数据。
 
-## Latest: v3.0.0
+## v3.0.0 (historical dual-route version)
 
-- [v3.0.0 (recommended)](versions/v3.0.0/research-idea-discovery/SKILL.md): independent application-driven and theory-driven routes, bidirectional transitions, mathematical counterexamples, proof review, and simulation protocols.
+- [v3.0.0](versions/v3.0.0/research-idea-discovery/SKILL.md): independent application-driven and theory-driven routes, bidirectional transitions, mathematical counterexamples, proof review, and simulation protocols.
 - [v3.0.0 ZIP](archives/research-idea-discovery-v3.0.0.zip)
 
 Based on the actual v2.0.0 files; all earlier versions remain available. Static package checks passed; Codex runtime and research workflow tests are pending.
+
+## Latest: v3.1.0
+
+- [v3.1.0（推荐）](versions/v3.1.0/research-idea-discovery/SKILL.md)：应用与理论双路线；协调者、规划者、执行者和审稿人；S1 单 Agent 完整基础模式，S2 多会话、S3 多 Agent 按实际能力增强；结构化交接、独立性标记与证据裁决。
+- [v3.1.0 ZIP](archives/research-idea-discovery-v3.1.0.zip)
+
+基于实际 v3.0.0，保留全部 56 个原文件路径，新增 11 个，共 67 个文件。历史版本保持不变。归档 CRC、内容哈希及新增引用静态核查通过；实际 Codex 调用、代理隔离和科研效果尚未测试。
