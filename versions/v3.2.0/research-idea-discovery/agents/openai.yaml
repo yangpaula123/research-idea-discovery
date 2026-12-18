@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Idea Discovery"
+  short_description: "双路线科研与分轮共研；研究者决策"
+  default_prompt: "Use $research-idea-discovery to calibrate my research goals, select the application-driven or theory-driven route, pursue evidence-based problem solving, and bridge routes only when justified. Use single-agent role separation by default, or isolated sessions and subagents when actually supported. Work in bounded rounds; present evidence and options, then stop at researcher-controlled decision gates before changing the problem, assumptions, baseline, protocol, analysis direction, formal validation, holdout access or budget. Verify novelty and proof or empirical evidence rigorously."

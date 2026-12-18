@@ -1,0 +1,1 @@
+task_id,parent_task_id,project,route,stage,claim_id,input_version,role,execution_mode,actual_agent_or_session_id,isolation_status,task_status,evidence_path,report_path,budget_used,data_exposure,decision,unresolved,next_task_id

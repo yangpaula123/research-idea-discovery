@@ -2,3 +2,4 @@
 c8bc7d9848de68dffedece4f302830e6be71841f37a1fe18139db88049c8153f  archives/research-idea-discovery-v2.0.0.zip
 b65e13f3f59acba158a0e9e624d05f73781bee44f953c0cfc612319ca92367fe  archives/research-idea-discovery-v3.0.0.zip
 cbce35a72924859572ccc58bf45b1f46ad140a2f7613967a8bee2bd6e964c2c7  archives/research-idea-discovery-v3.1.0.zip
+d3b3dd8a3f332f193e22b17ef99f1276bd81791597c1e3f3da97246f2f3ebe57  archives/research-idea-discovery-v3.2.0.zip
